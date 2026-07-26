@@ -1,0 +1,28 @@
+# Python environments
+venv/
+env/
+.env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model weights & generated biometric databases
+*.pt
+*.onnx
+face_database.pkl
+.insightface/
+models/
+
+# Logs and temporary files
+*.log
+scratch/
+tmp/
+
+# OS and IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
